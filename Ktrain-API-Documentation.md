@@ -25,7 +25,7 @@ These instances are returned from the data loading functions in the ktrain visio
  
  -   **fpath**  (*path to keras.Modal instance*) 
 <br>
-#### Utility Functions:
+**Utility Functions:**
 
 `release_gpu_memory(device=0)`
 
